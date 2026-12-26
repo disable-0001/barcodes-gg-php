@@ -1,0 +1,19 @@
+{
+    "name": "barcodesgg/sdk",
+    "description": "PHP client for barcode lookup (UPC, EAN, GTIN), sneaker resale prices per size and eBay sold prices. Offline GTIN check digit functions.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["barcode", "upc", "ean", "gtin", "barcode lookup", "check digit", "gtin validator", "ebay sold prices", "ebay api", "sneakers", "stockx"],
+    "homepage": "https://barcodes.gg/barcode-lookup-api",
+    "support": {
+        "docs": "https://barcodes.gg/guide/docs/api-instructions/resale-prices/",
+        "issues": "https://github.com/disable-0001/barcodes-gg-php/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": { "BarcodesGg\\": "src/" }
+    }
+}
