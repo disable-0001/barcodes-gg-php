@@ -9,7 +9,10 @@ A small PHP package for the [Barcodes.gg](https://barcodes.gg) API. It needs PHP
 
 We run the API, and this package is ours.
 
+The package is not on Packagist yet. Add this repository to your project first:
+
 ```sh
+composer config repositories.barcodesgg vcs https://github.com/disable-0001/barcodes-gg-php
 composer require barcodesgg/sdk
 ```
 
